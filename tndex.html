@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>آرایشگاه مردانه دایان | صفحه تست</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --primary:#ff6b35;
+      --primary-dark:#e85b28;
+      --line:#e5e7eb;
+      --shadow:0 20px 45px rgba(15,23,42,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Tahoma, Arial, sans-serif;
+      background:linear-gradient(180deg,#fff 0%, var(--bg) 100%);
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .wrap{
+      width:100%;
+      max-width:760px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid rgba(229,231,235,.9);
+      border-radius:24px;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .hero{
+      background:linear-gradient(135deg,var(--primary) 0%, #ff8a5b 100%);
+      color:#fff;
+      padding:34px 28px;
+      text-align:center;
+    }
+    .badge{
+      display:inline-block;
+      background:rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.25);
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:14px;
+      margin-bottom:14px;
+      backdrop-filter:blur(8px);
+    }
+    h1{
+      margin:0;
+      font-size:clamp(28px, 4vw, 40px);
+      line-height:1.3;
+    }
+    .subtitle{
+      margin:12px 0 0;
+      font-size:16px;
+      opacity:.95;
+    }
+    .content{
+      padding:28px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+      margin-bottom:24px;
+    }
+    .box{
+      background:#fafafa;
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+    }
+    .label{
+      font-size:13px;
+      color:var(--muted);
+      margin-bottom:8px;
+    }
+    .value{
+      font-size:18px;
+      font-weight:700;
+      color:var(--text);
+      word-break:break-word;
+    }
+    .notice{
+      background:#fff7ed;
+      border:1px solid #fed7aa;
+      color:#9a3412;
+      border-radius:18px;
+      padding:16px 18px;
+      margin-bottom:24px;
+      font-size:15px;
+      line-height:1.9;
+    }
+    .footer{
+      border-top:1px solid var(--line);
+      padding-top:18px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.9;
+      text-align:center;
+    }
+    @media (max-width:640px){
+      .content{padding:20px}
+      .grid{grid-template-columns:1fr}
+      .hero{padding:28px 20px}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="hero">
+        <div class="badge">صفحه تستی</div>
+        <h1>آرایشگاه مردانه دایان</h1>
+        <p class="subtitle">این صفحه برای تست نمایش اطلاعات و لینک موقت ساخته شده است.</p>
+      </header>
+
+      <div class="content">
+        <div class="grid">
+          <div class="box">
+            <div class="label">شماره تماس</div>
+            <div class="value">۰۹۱۳۴۴۵۱۵۰۲</div>
+          </div>
+          <div class="box">
+            <div class="label">آدرس</div>
+            <div class="value">سیرجان، زیگورات سنتر</div>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>تست:</strong>
+          این یک صفحه موقت و آزمایشی است و برای بررسی اولیه لینک و نمایش اطلاعات استفاده می‌شود.
+        </div>
+
+        <div class="footer">
+          © صفحه تستی آرایشگاه مردانه دایان
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
